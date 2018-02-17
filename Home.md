@@ -8,5 +8,9 @@ Component which has most components connected is considered as root and it is pl
 Routing algorithm is not ideal. I am searching for improvement.
 
 Maybe useful links
+
 http://www.c-sharpcorner.com/article/using-generic-algorithms-to-layout-circuit-boards/
+
 http://rtsys.informatik.uni-kiel.de/~biblio/downloads/theses/msp-dt.pdf
+
+https://notebooks.azure.com/trackdr/libraries/patrickfuller-jgraph/html/python/force_directed_layout.py
