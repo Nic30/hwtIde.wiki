@@ -14,3 +14,5 @@ http://www.c-sharpcorner.com/article/using-generic-algorithms-to-layout-circuit-
 http://rtsys.informatik.uni-kiel.de/~biblio/downloads/theses/msp-dt.pdf
 
 https://notebooks.azure.com/trackdr/libraries/patrickfuller-jgraph/html/python/force_directed_layout.py
+
+http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=FB110B21635101CF9C87B20551AF4E8E?doi=10.1.1.47.7745&rep=rep1&type=pdf
