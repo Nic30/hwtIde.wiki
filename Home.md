@@ -16,3 +16,7 @@ http://rtsys.informatik.uni-kiel.de/~biblio/downloads/theses/msp-dt.pdf
 https://notebooks.azure.com/trackdr/libraries/patrickfuller-jgraph/html/python/force_directed_layout.py
 
 http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=FB110B21635101CF9C87B20551AF4E8E?doi=10.1.1.47.7745&rep=rep1&type=pdf
+
+http://www.eclipse.org/elk/documentation/tooldevelopers/graphdatastructure/jsonformat.html
+
+https://github.com/eclipse/elk
