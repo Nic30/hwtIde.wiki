@@ -20,3 +20,5 @@ http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=FB110B21635101CF9C87B20
 http://www.eclipse.org/elk/documentation/tooldevelopers/graphdatastructure/jsonformat.html
 
 https://github.com/eclipse/elk
+
+https://github.com/ogdf/ogdf/tree/master/src/ogdf
